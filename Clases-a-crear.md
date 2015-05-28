@@ -17,7 +17,7 @@
     - Matriz obtenerU()
     - Matriz ObtenerPibote()
 
-###Clase Entorno Visual
+###Clase Window
 * Variables
     - Jframe Ventana
     - Jpanel Panel
