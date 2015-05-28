@@ -1,6 +1,6 @@
 ###Clase LUDescomposicion
 * Variables 
-    *double[][] LU;
+    * double[][] LU;
     * int pibote2;
 * Métodos
     * LUPSOLVE(Matriz temp)	
